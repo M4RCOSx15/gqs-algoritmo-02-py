@@ -16,7 +16,7 @@ O algoritmo utiliza a biblioteca nativa `secrets` do Python para gerar tokens cr
 Para clonar o repositório localmente, copie o link diretamente do GitHub e rode o seguinte comando:
 
 ```bash
-git clone https://github.com/cavalcante-dev/gqs-algoritmo-02-py.git
+https://github.com/M4RCOSx15/gqs-algoritmo-02-py.git
 ```
 
 Ou faça o download do arquivo ZIP diretamente pelo GitHub.
